@@ -49,13 +49,3 @@ credentials.json
 # OS & logs
 *.log
 Thumbs.db
-
-# Publish hygiene & bloat exclusions
-.npm-cache/
-.build/
-android/app/build/
-android/.gradle/
-android/local.properties
-ios/App/Pods/
-.venv/
-coverage/
